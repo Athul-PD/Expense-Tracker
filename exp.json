@@ -1,0 +1,27 @@
+{
+  "income": [
+    { "id": 1, "name": "Commission", "icon": "📄", "color": "#FF9966" },
+    { "id": 2, "name": "Deposit", "icon": "🖨️", "color": "#A188FF" },
+    { "id": 3, "name": "Rent", "icon": "🏠", "color": "#4DD0E1" },
+    { "id": 4, "name": "Salary", "icon": "💰", "color": "#FF6699" },
+    { "id": 5, "name": "Savings", "icon": "🐷", "color": "#FFD54F" }
+  ],
+  "expense": [
+    { "id": 1, "name": "Entertainment", "icon": "📺", "color": "#FF6699" },
+    { "id": 2, "name": "Food", "icon": "🍔", "color": "#26C6DA" },
+    { "id": 3, "name": "Footwear", "icon": "👡", "color": "#FF8A65" },
+    { "id": 4, "name": "Fuel", "icon": "⛽", "color": "#FFEB3B" },
+    { "id": 5, "name": "General", "icon": "📜", "color": "#BA68C8" },
+    { "id": 6, "name": "Health", "icon": "🤒", "color": "#4DB6AC" },
+    { "id": 7, "name": "Holidays", "icon": "🏖️", "color": "#F48FB1" },
+    { "id": 8, "name": "Home", "icon": "🏡", "color": "#9575CD" },
+    { "id": 9, "name": "Kids", "icon": "👨‍👩‍👧", "color": "#FFB74D" },
+    { "id": 10, "name": "Medical", "icon": "😷", "color": "#4DD0E1" },
+    { "id": 11, "name": "Others", "icon": "🔵", "color": "#FFD54F" },
+    { "id": 12, "name": "Pets", "icon": "🐶", "color": "#FF7043" },
+    { "id": 13, "name": "Shopping", "icon": "🛍️", "color": "#FF8A65" },
+    { "id": 14, "name": "Sports", "icon": "🏀", "color": "#F06292" },
+    { "id": 15, "name": "Transportation", "icon": "✈️", "color": "#FFD54F" },
+    { "id": 16, "name": "Vehicle", "icon": "🚗", "color": "#9575CD" }
+  ]
+}

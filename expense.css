@@ -1,0 +1,275 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+:root{
+    --header-bgc : #36D15A;
+    --header-second-bgc : #0C9D37;
+    --white: whitesmoke;
+    --loss-txt-color: red;
+    --profit-txt-color: darkgreen;
+    --date-color: rgb(235, 233, 233);
+}
+body{
+    font-family: Verdana, sans-serif;
+    font-size: 13px;
+    height: 100vh;
+    width: 100%;
+    background-color: rgb(29, 29, 31);
+}
+/* HEADING SECTION STARTS HERE.. */
+.header{
+    width: 100%;
+}
+.all-contain-header{
+    position: relative;
+    height: 10rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--header-bgc);
+    border-bottom-left-radius: 10%;
+    border-bottom-right-radius: 20%;
+}
+.innerheader-info{
+    position: absolute;
+    width: 80%;
+    height: 10rem;
+    bottom: -30px;
+    border-radius: 15px;
+    padding: 10px 10px;
+    background-color: var(--header-second-bgc);
+    display: flex;
+    gap: 5px;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.innerheader-info p{
+    font-size: 18px;
+    font-weight: bold;
+    color: var(--white);
+}
+.innerheader-info h2{
+    color: var(--white);
+}
+.income-expense{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.arrows{
+    box-shadow: 0 0px 15px rgba(0, 0, 0, 0.5);
+    padding: 10px;
+    border-radius: 100%;
+}
+.white-border{
+    background-color: var(--white);
+    padding: 4px 20px;
+    border-radius: 8px;
+}
+.income{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    padding: 15px 40px;
+}
+.income p{
+    color: var(--profit-txt-color);
+    font-size: 14px;
+    font-weight: normal;
+}
+.income i{
+    color: green;
+}
+.expense{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    padding: 15px 40px;
+}
+.expense i{
+    color: red;
+}
+.expense p{
+    color: var(--loss-txt-color);
+    font-size: 14px;
+    font-weight: normal;
+}
+.right{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+/* HEADING SECTION END HERE...*/
+
+/* MAIN SECTION STARTS HERE... */
+main{
+    margin-top: 3rem;
+    width: 100%;
+}
+.transactions-container{
+    position: relative;
+    width: 80%;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.transaction-history{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+.transaction-history h3{
+    font-size: 18px;
+    color: var(--white);
+}
+.transaction-history button{
+    padding: 6px 12px;
+    border-radius: 4px;
+    border: none;
+    background-color: rgb(22, 22, 22,0.9);
+    color: var(--header-second-bgc);
+    font-weight: bold;
+}
+.transaction-details{
+    background-color: rgb(56, 55, 55);
+    padding: 8px;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: var(--white);
+    font-weight: bold;
+}
+.img-text{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.img-text img{
+    width: 20%;
+}
+.img-text p{
+    font-size: 20px;
+}
+.paise-date{
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+.paise-date :first-child{
+    color: var(--header-bgc);
+    font-size: 15px;
+}
+.paise-date :last-child{
+    color: var(--date-color);
+}
+/* MAIN SECTION END HERE... */
+
+/* FOOTER SECTION STARTS HERE... */
+footer{
+    position: fixed;
+    bottom: 0px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+.add-task{
+    background-color: rgb(25, 162, 25);
+    padding: 25px;
+    border-radius: 100%;
+}
+.add-task i{
+    font-size: 20px;
+    color: var(--white);
+}
+/* FOOTER SECTION END HERE... */
+
+/* Second page */
+.first-page{
+    display: none;
+}
+.second-page{
+    display: none;
+}
+.header-section{
+    padding: 30px 30px 0 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    gap: 10rem;
+    background-color: whitesmoke;    
+    color: gray;
+    
+}
+.header-section h3{
+    font-size: 1.4rem;
+    font-weight: bold;
+}
+.all-container{
+    height: auto;
+    padding: 25px;
+    display: grid;
+    grid-template-columns: repeat(5,1fr);
+    gap: 15px;
+    height: 400px;
+}
+.box{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    background-color: red;
+    border-radius: 8px;
+}
+.box p{
+    font-size: 1rem;
+    padding-bottom: 18px;
+}
+.box .icon{
+    font-size: 3rem;
+}
+/* CALCULATOR SECTION STYLE */
+.footer{
+    display: none;
+    width: 100%;
+}
+.calculator{
+    width: 100%;
+    position: fixed;
+    bottom: 0;
+}
+.calculator input{
+    width: 100%;
+    height: 50px;
+    border: none;
+    outline: none;
+    font-size: 1.3rem;
+    text-align: right;
+    background-color: black;
+    color: white;
+    padding-right: 20px;
+}
+.numbers{
+    padding: 10px;
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    width: auto;
+    height: auto;
+    background-color: black;
+    gap: 10px;
+    text-align: center;
+    font-size: 2rem;
+}
+.numbers p{
+    background-color: white;
+    border-radius: 12px;
+    padding: 10px;
+    color: black;
+}

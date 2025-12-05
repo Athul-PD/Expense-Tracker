@@ -1,0 +1,87 @@
+@media (max-width: 318px){
+    /* HEADING SECTION first page */
+    .all-contain-header{
+        height: 12rem;
+    }
+    .innerheader-info{
+        height: auto;
+    }
+    .income-expense{
+        flex-direction: column;
+        gap: 15px;
+    }
+    .income{
+        width: 100%;
+    }
+    .expense{
+        width: 100%;
+    }
+    /* HEADING SECTION Second page */
+    .header-section{
+        gap: 10px;
+        padding: 10px;
+    }
+    .all-container{
+        padding: 15px 15px;
+        grid-template-columns: repeat(2,1fr);
+        height: auto;
+    }
+}
+@media (min-width: 319px) and (max-width: 480px){
+    /* HEADING SECTION */
+    .innerheader-info{
+        height: auto;
+    }
+    .income-expense{
+        padding: 10px;
+        gap: 10px;
+    }
+    .arrows{
+        padding: 4px;
+    }
+    .income{
+        padding: 4px;
+    }
+    .expense{
+        padding: 4px;
+    }
+        /* HEADING SECTION Second page */
+    .header-section{
+        gap: 10px;
+        padding: 10px;
+    }
+    .all-container{
+        margin-top: -40px;
+        padding: 15px 15px;
+        grid-template-columns: repeat(2,1fr);
+        height: auto;
+    }
+}
+@media (min-width: 481px) and (max-width: 768px){
+    /* HEADING SECTION */
+    .innerheader-info{
+        height: auto;
+    }
+    .income-expense{
+        padding: 20px;
+    }
+    .arrows{
+        padding: 6px;
+    }
+    .income{
+        padding: 10px 20px;
+    }
+    .expense{
+        padding: 10px 20px;
+    }
+        /* HEADING SECTION Second page */
+    .header-section{
+        gap: 10px;
+        padding: 10px;
+    }
+    .all-container{
+        padding: 15px 15px;
+        grid-template-columns: repeat(3,1fr);
+        height: auto;
+    }
+}

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Tracker</title>
+    <link rel="stylesheet" href="expense.css">
+    <link rel="stylesheet" href="mediaqueries.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+    <script src="expense.js" defer></script>
+</head>
+<body>
+    <div class=" first">
+    <header>
+        <div class="all-contain-header">
+            <div class="innerheader-info">
+                <p>Total Balance</p>
+                <h2>$<span id="total-bal">0</span></h2>
+                <div class="income-expense">
+                    <div class="income white-border">
+                        <div class="arrows">
+                        <i class="fa-solid fa-arrow-down"></i>
+                        </div>
+                        <div class="right">
+                            <h3>Income</h3>
+                            <p>$<span id="totalProfit">0</span></p>
+                        </div>
+                    </div>
+                    <div class="expense white-border">
+                        <div class="arrows">
+                        <i class="fa-solid fa-arrow-up"></i>
+                        </div>
+                        <div class="right">
+                            <h3>Expense</h3>
+                            <p>$<span id="totalLoss">0</span></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <main>
+        <div class="transactions-container">
+            <div class="transaction-history">
+              <h3>Recent Transactions</h3>
+              <button>See All</button>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <div id="add" class="add-task">
+            <p><i class="fa-solid fa-plus"></i></p>
+        </div>
+    </footer>
+    </div>
+
+                <!-- SECOND PAGE -->
+<div class="second-page">
+    <header>
+        <div class="header-section">
+            <h3 id="exp-btn">EXPENSE</h3>
+            <h3 id="inc-btn">INCOME</h3>
+        </div>
+    </header>
+    <main>
+        <div class="all-container">
+
+        </div>
+    </main>
+    <footer class="footer">
+        <div class="calculator">
+            <input type="text" id="input" placeholder="0" readonly>
+            <div class="numbers">
+                <p data-value="7">7</p>
+                <p data-value="8">8</p>
+                <p data-value="9">9</p>
+                <p data-value="AC">AC</p>
+
+                <p data-value="4">4</p>
+                <p data-value="5">5</p>
+                <p data-value="6">6</p>
+                <p data-value="+">+</p>
+
+                <p data-value="1">1</p>
+                <p data-value="2">2</p>
+                <p data-value="3">3</p>
+                <p data-value="-">-</p>
+
+                <p data-value="=">=</p>
+                <p data-value="0">0</p>
+                <p data-value="Del">Del</p>
+                <p class="done">Done</p>
+            </div>
+        </div>
+    </footer>
+</div>
+</body>
+</html>
