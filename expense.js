@@ -88,22 +88,7 @@ function showData(type,category){
         })
     })
 }
-// done.addEventListener('click',()=>{
-//     if(!selectedBox){
-//         alert('Please select an item!')
-//         return;
-//     }
 
-//     if(input?.value.trim() === '' || isNaN(Number(input.value))){
-//         alert('Please enter amount')
-//         input.value = '';
-//         return;
-//     }
-//     if(input.value === 'undefined' || input.value === 'Error') return input.value = ''
-//     transactionHistory(selectedBox)
-//     selectedBox = null;
-
-//     })
 
 done.addEventListener('click', () => {
     if (!selectedBox) {
